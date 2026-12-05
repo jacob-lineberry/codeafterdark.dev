@@ -51,7 +51,7 @@ jobs:
       # (scripts/diagrams.py), so a drawing never outlives a change to the palette, the code
       # font or Mermaid. Nothing is cached: Playwright advises against caching browsers, and a
       # cache a pull request can read is one it can poison.
-      - uses: astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d # v10.4.0
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
         with:
           version: "0.13.8"
           python-version: "3.12"
