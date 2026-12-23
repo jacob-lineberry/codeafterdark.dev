@@ -170,6 +170,7 @@ function initNight() {
       home.svg.classList.add("petting");
       clearTimeout(nap);
       nap = setTimeout(() => home.svg.classList.remove("petting"), 2400);
+      announce("the cat purrs");
     });
   }
 

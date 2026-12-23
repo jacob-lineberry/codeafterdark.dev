@@ -337,6 +337,8 @@ kbd {
   .intro .links, .prose .links { display: grid; grid-template-columns: repeat(2, max-content); column-gap: 2rem; }
   .intro .links { justify-content: center; }
 }
+/* the reader's own text set much larger (em here follows it): one link to a line */
+@media (max-width: 19em) { .intro .links, .prose .links { grid-template-columns: minmax(0, max-content); } }
 /* the icon beside each label (icon.html): the underline runs under the label only */
 .links .icon, .sub .icon { flex: none; width: 16px; height: 16px; }
 /* "subscribe by rss" (subscribe.html): quieter than the links, the feed's own invitation */
@@ -409,6 +411,8 @@ kbd {
   padding: 0.75rem 0;
 }
 .posts.compact .when { grid-column: 1; grid-row: 1; font: 0.8rem/1.5 var(--mono); color: var(--subtle); }
+/* the row lines up on the date's baseline, not on the moon's lower edge */
+.posts.compact .when time { align-self: baseline; }
 .posts.compact .mins { grid-column: 2; grid-row: 1; font: 0.8rem/1.5 var(--mono); color: var(--subtle); }
 .posts.compact .mins::before { content: "·" / ""; margin-right: 0.6rem; }
 .posts.compact h3 { grid-column: 1 / -1; grid-row: 2; font-size: 1.08rem; line-height: 1.4; font-weight: 600; letter-spacing: 0; }
@@ -879,6 +883,8 @@ kbd {
 .related .meta { margin-top: 0.15rem; }
 /* last and quiet: where else to find the writer, and the feed */
 .after { margin-top: 2.6rem; padding-top: 1.2rem; border-top: 1px solid var(--line-soft); }
+/* no posts between: the signature's rule is enough */
+.signed + .after { margin-top: 0; border-top: 0; }
 .after .links { justify-content: flex-start; gap: 0.2rem 1.25rem; margin: 0; font-size: 0.88rem; }
 .after .links a { color: var(--subtle); }
 .after .links .sub { margin-block: 0; }
@@ -941,8 +947,9 @@ kbd {
   /* the name and the feed on one line, the menu centred under them, as on the home page */
   .top { grid-template-columns: 1fr auto; gap: 0.5rem 1rem; padding-top: 1rem; padding-bottom: 0.75rem; }
   .top .feed { grid-column: 2; grid-row: 1; }
-  .menu { grid-column: 1 / -1; grid-row: 2; justify-self: center; gap: 1.2rem; }
-  .top-links { gap: 1.2rem; }
+  /* both wrap, for a reader whose text is set larger than the row can hold */
+  .menu { grid-column: 1 / -1; grid-row: 2; justify-self: center; flex-wrap: wrap; justify-content: center; gap: 0 1.2rem; }
+  .top-links { flex-wrap: wrap; justify-content: center; gap: 0 1.2rem; }
   .top--home .menu { grid-row: 1; }
 
   .pager { grid-template-columns: 1fr; }
