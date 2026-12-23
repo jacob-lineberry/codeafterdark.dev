@@ -306,10 +306,12 @@ export function scene({ things = true, frame = 0.5, city = {}, sky = "shades" } 
   }
   // the recess round the glass, lit by the glass
   for (let y = GLASS.y0 - 1; y <= GLASS.y1 + 1; y++) for (let x = GLASS.x0 - 1; x <= GLASS.x1 + 1; x++) set(x, y, "bezelIn", 0.55, 0);
-  // the glass, a little brighter in the middle
+  // the glass, brighter toward the middle in three flat steps: no dither, which would clutter
+  // the code (a character's cell is one shade, two pixels tall)
   for (let y = GLASS.y0; y <= GLASS.y1; y++) for (let x = GLASS.x0; x <= GLASS.x1; x++) {
     if ((x === GLASS.x0 || x === GLASS.x1) && (y === GLASS.y0 || y === GLASS.y1)) continue;
-    glow(x, y, Math.hypot((x - gcx) / 17, (y - gcy) / 13) < 0.7 ? "glass1" : "glass0");
+    const d = Math.hypot((x - gcx) / 17, (y - gcy) / 13);
+    glow(x, y, d < 0.55 ? "glass2" : d < 0.85 ? "glass1" : "glass0");
   }
   glow(97, 37, "led");
   for (const x of [66, 67, 68]) set(x, 37, "caseTop", 0.05, 0);
@@ -476,7 +478,7 @@ export function colours(hour, keys, hours = HOURS) {
     // the beacon is an aircraft light, so a true red: coral, the palette's red, reads salmon as
     // one pixel, so this is coral taken deeper and redder, oklch(0.64 0.2 27)
     beacon: [0.64, 0.2 * Math.cos((27 * Math.PI) / 180), 0.2 * Math.sin((27 * Math.PI) / 180)],
-    glass0: mix(g, P.turquoise, 0.105), glass1: mix(g, P.turquoise, 0.13), led: mix(g, P.palm, 0.95),
+    glass0: mix(g, P.turquoise, 0.17), glass1: mix(g, P.turquoise, 0.205), glass2: mix(g, P.turquoise, 0.24), led: mix(g, P.palm, 0.95),
     "win-marigold": mix(city, P.marigold, 0.62), "win-flamingo": mix(city, P.flamingo, 0.62), "win-turquoise": mix(city, P.turquoise, 0.62),
     // the cat awake: eyes the screen's light catches; the heart it gives off; and the rain on
     // the glass, some nights (head.html)
@@ -487,11 +489,11 @@ export function colours(hour, keys, hours = HOURS) {
     steam0: mix(g, P.soft, 0.7), steam1: mix(g, P.soft, 0.52), steam2: mix(g, P.soft, 0.36),
     fall0: P.text, fall1: mix(sky(1), P.periwinkle, 0.62), fall2: mix(sky(1), P.periwinkle, 0.3),
     z0: mix(g, P.soft, 0.55), z1: mix(g, P.soft, 0.7), z2: mix(g, P.soft, 0.85),
-    "sx-tab": g, "sx-dim": P.subtle, "sx-ln": mix(g, P.subtle, 0.62), "sx-kw": P.azalea, "sx-fn": P.turquoise, "sx-pu": P.subtle,
-    "sx-id": P.text, "sx-st": P.palm, "sx-cm": P.subtle, "sx-mode": g, "sx-clock": P.subtle, "sx-cur": g,
+    "sx-tab": g, "sx-dim": P.soft, "sx-ln": mix(g, P.subtle, 0.62), "sx-kw": P.azalea, "sx-fn": P.turquoise, "sx-pu": P.soft,
+    "sx-id": P.text, "sx-st": P.palm, "sx-cm": P.soft, "sx-mode": g, "sx-clock": P.soft, "sx-cur": g,
     // the moon: its face, craters, the soft edge of its shadow, and its unlit disc against that hour's sky
     "moon-lit": P.text, "moon-crater": mix(P.text, P.periwinkle, 0.32), "moon-edge": mix(P.text, P.periwinkle, 0.18),
-    "moon-dark": mix(sky(skyBand(H.moon[1])), P.periwinkle, 0.1), "moon-halo": P.periwinkle,
+    "moon-dark": mix(sky(skyBand(H.moon[1])), P.periwinkle, 0.04), "moon-halo": P.periwinkle,
   };
   for (let b = 0; b < 5; b++) E["sky" + b] = sky(b);
   for (let b = 0; b < 4; b++) E["sky" + b + "h"] = mix(sky(b), sky(b + 1), 0.5);

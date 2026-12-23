@@ -55,9 +55,11 @@ export function render(S, reg, { room, crop = { x0: 0, x1: PW - 1, y0: 0, y1: PH
   const inCrop = (x, y) => x >= crop.x0 && x <= crop.x1 && y >= crop.y0 && y <= crop.y1;
   const K = Array.from({ length: PH }, (_, y) => Array.from({ length: PW }, (_, x) => pixelKey(S, x, y)));
   const C = S.cls.map((r) => r.slice());
+  const under = new Map();   // what is behind the caret, seen while it blinks off
   // a cell with a character has one background: its upper pixel's, or the character's own
   for (const g of S.glyphs) {
     const y = g.r * 2, k = g.bg ?? K[y][g.c];
+    if (g.cls.split(" ").includes("cur")) for (const yy of [y, y + 1]) under.set(`${g.c},${yy}`, K[y][g.c]);
     K[y][g.c] = K[y + 1][g.c] = k;
     if (g.cls.split(" ").includes("cur")) C[y][g.c] = C[y + 1][g.c] = "cur";
   }
@@ -68,6 +70,8 @@ export function render(S, reg, { room, crop = { x0: 0, x1: PW - 1, y0: 0, y1: PH
     // has no edge of its own
     if (K[y][x] === "wall.0.0" && !C[y][x]) continue;
     const k = K[y][x], layer = k.startsWith("sky") ? back : front, id = `${k}|${C[y][x]}`;
+    const u = under.get(`${x},${y}`);
+    if (u) (front.get(`${u}|`) || front.set(`${u}|`, []).get(`${u}|`)).push([x, y]);
     (layer.get(id) || layer.set(id, []).get(id)).push([x, y]);
   }
   const paths = (layer) => [...layer].map(([id, px]) => {

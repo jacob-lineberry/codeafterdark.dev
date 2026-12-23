@@ -24,16 +24,16 @@
 .scene .kl{fill:#6e6a7a}
 .scene .km{fill:#646071}
 .scene .kn{fill:#18172c}
-.scene .ko{fill:#9a9cb7}
+.scene .ko{fill:#b9bcd1}
 .scene .kp{fill:#64657f}
 .scene .kq{fill:#ee8ab2}
 .scene .kr{fill:#ece2e6}
 .scene .ks{fill:#67d3d6}
-.scene .kt{fill:#9a9cb7}
+.scene .kt{fill:#b9bcd1}
 .scene .ku{fill:#96ba84}
-.scene .kv{fill:#9a9cb7}
+.scene .kv{fill:#b9bcd1}
 .scene .kw{fill:#18172c}
-.scene .kx{fill:#9a9cb7}
+.scene .kx{fill:#b9bcd1}
 .scene .ky{fill:#202138}
 .scene .kz{fill:#26233d}
 .scene .k10{fill:#2b2541}
@@ -52,74 +52,75 @@
 .scene .k1d{fill:#305060}
 .scene .k1e{fill:#272435}
 .scene .k1f{fill:#56a5ad}
-.scene .k1g{fill:#21283c}
-.scene .k1h{fill:#232c40}
-.scene .k1i{fill:#ed4b43}
-.scene .k1j{fill:#0f0f1f}
-.scene .k1k{fill:#67d3d6}
-.scene .k1l{fill:#89987b}
-.scene .k1m{fill:#4a5a53}
-.scene .k1n{fill:#414d4c}
-.scene .k1o{fill:#fe9cc3}
-.scene .k1p{fill:#704865}
-.scene .k1q{fill:#a66d8c}
-.scene .k1r{fill:#8f5a75}
-.scene .k1s{fill:#2d525b}
-.scene .k1t{fill:#8fb180}
-.scene .k1u{fill:#2e273d}
-.scene .k1v{fill:#111226}
-.scene .k1w{fill:#0d0c20}
-.scene .k1x{fill:#343443}
-.scene .k1y{fill:#2b2d3d}
-.scene .k1z{fill:#8d758d}
-.scene .k20{fill:#8d6b85}
-.scene .k21{fill:#8d617e}
-.scene .k22{fill:#835861}
-.scene .k23{fill:#705b73}
-.scene .k24{fill:#201a27}
-.scene .k25{fill:#6d506a}
-.scene .k26{fill:#6e4b58}
-.scene .k27{fill:#5a4049}
-.scene .k28{fill:#414657}
-.scene .k29{fill:#72667c}
-.scene .k2a{fill:#6a4561}
-.scene .k2b{fill:#111024}
-.scene .k2c{fill:#1e182e}
-.scene .k2d{fill:#2b2137}
-.scene .k2e{fill:#1c2437}
-.scene .k2f{fill:#212e41}
-.scene .k2g{fill:#26394b}
-.scene .k2h{fill:#383c4d}
-.scene .k2i{fill:#171a2e}
-.scene .k2j{fill:#262437}
-.scene .k2k{fill:#403349}
-.scene .k2l{fill:#384b5b}
-.scene .k2m{fill:#41606e}
-.scene .k2n{fill:#497581}
-.scene .k2o{fill:#2f3749}
-.scene .k2p{fill:#212f42}
-.scene .k2q{fill:#4c7684}
-.scene .k2r{fill:#263b4c}
-.scene .k2s{fill:#54909b}
-.scene .k2t{fill:#2c4657}
-.scene .k2u{fill:#5dabb3}
-.scene .k2v{fill:#484155}
-.scene .k2w{fill:#16192d}
-.scene .k2x{fill:#1b2437}
-.scene .k2y{fill:#2c2b41}
-.scene .k2z{fill:#483b53}
-.scene .k30{fill:#504a60}
-.scene .k31{fill:#3f5768}
-.scene .k32{fill:#364154}
-.scene .k33{fill:#486f7e}
-.scene .k34{fill:#518793}
-.scene .k35{fill:#0e0d1f}
-.scene .k36{fill:#111325}
-.scene .k37{fill:#15192a}
+.scene .k1g{fill:#263346}
+.scene .k1h{fill:#29394b}
+.scene .k1i{fill:#2c3f51}
+.scene .k1j{fill:#ed4b43}
+.scene .k1k{fill:#0f0f1f}
+.scene .k1l{fill:#67d3d6}
+.scene .k1m{fill:#89987b}
+.scene .k1n{fill:#4a5a53}
+.scene .k1o{fill:#414d4c}
+.scene .k1p{fill:#fe9cc3}
+.scene .k1q{fill:#704865}
+.scene .k1r{fill:#a66d8c}
+.scene .k1s{fill:#8f5a75}
+.scene .k1t{fill:#2d525b}
+.scene .k1u{fill:#8fb180}
+.scene .k1v{fill:#2e273d}
+.scene .k1w{fill:#111226}
+.scene .k1x{fill:#0d0c20}
+.scene .k1y{fill:#343443}
+.scene .k1z{fill:#2b2d3d}
+.scene .k20{fill:#8d758d}
+.scene .k21{fill:#8d6b85}
+.scene .k22{fill:#8d617e}
+.scene .k23{fill:#835861}
+.scene .k24{fill:#705b73}
+.scene .k25{fill:#201a27}
+.scene .k26{fill:#6d506a}
+.scene .k27{fill:#6e4b58}
+.scene .k28{fill:#5a4049}
+.scene .k29{fill:#414657}
+.scene .k2a{fill:#72667c}
+.scene .k2b{fill:#6a4561}
+.scene .k2c{fill:#111024}
+.scene .k2d{fill:#1e182e}
+.scene .k2e{fill:#2b2137}
+.scene .k2f{fill:#1c2437}
+.scene .k2g{fill:#212e41}
+.scene .k2h{fill:#26394b}
+.scene .k2i{fill:#383c4d}
+.scene .k2j{fill:#171a2e}
+.scene .k2k{fill:#262437}
+.scene .k2l{fill:#403349}
+.scene .k2m{fill:#384b5b}
+.scene .k2n{fill:#41606e}
+.scene .k2o{fill:#497581}
+.scene .k2p{fill:#2f3749}
+.scene .k2q{fill:#212f42}
+.scene .k2r{fill:#4c7684}
+.scene .k2s{fill:#263b4c}
+.scene .k2t{fill:#54909b}
+.scene .k2u{fill:#2c4657}
+.scene .k2v{fill:#5dabb3}
+.scene .k2w{fill:#484155}
+.scene .k2x{fill:#16192d}
+.scene .k2y{fill:#1b2437}
+.scene .k2z{fill:#2c2b41}
+.scene .k30{fill:#483b53}
+.scene .k31{fill:#504a60}
+.scene .k32{fill:#3f5768}
+.scene .k33{fill:#364154}
+.scene .k34{fill:#486f7e}
+.scene .k35{fill:#518793}
+.scene .k36{fill:#0e0d1f}
+.scene .k37{fill:#111325}
+.scene .k38{fill:#15192a}
 .scene .mn-lit{fill:#ece2e6}
 .scene .mn-crater{fill:#d4d8ec}
 .scene .mn-edge{fill:#dedce9}
-.scene .mn-dark{fill:#2b2f49}
+.scene .mn-dark{fill:#25263f}
 .scene .mn-halo{fill:#a0c1f5}
 /* 2am */
 [data-hour="2am"] .scene .k2{fill:#462b3f}
@@ -136,19 +137,19 @@
 [data-hour="2am"] .scene .k15{fill:#5a3d58}
 [data-hour="2am"] .scene .k17{fill:#41334b}
 [data-hour="2am"] .scene .k18{fill:#61445e}
-[data-hour="2am"] .scene .k1l{fill:#879679}
-[data-hour="2am"] .scene .k1q{fill:#9d6283}
-[data-hour="2am"] .scene .k1r{fill:#87506c}
-[data-hour="2am"] .scene .k1u{fill:#2d263c}
-[data-hour="2am"] .scene .k22{fill:#81555f}
-[data-hour="2am"] .scene .k26{fill:#6c4956}
-[data-hour="2am"] .scene .k2c{fill:#1d172d}
-[data-hour="2am"] .scene .k2d{fill:#2a1f35}
-[data-hour="2am"] .scene .k2k{fill:#3f3147}
-[data-hour="2am"] .scene .k2v{fill:#473f53}
-[data-hour="2am"] .scene .k2z{fill:#463950}
-[data-hour="2am"] .scene .k30{fill:#4e485e}
-[data-hour="2am"] .scene .mn-dark{fill:#353250}
+[data-hour="2am"] .scene .k1m{fill:#879679}
+[data-hour="2am"] .scene .k1r{fill:#9d6283}
+[data-hour="2am"] .scene .k1s{fill:#87506c}
+[data-hour="2am"] .scene .k1v{fill:#2d263c}
+[data-hour="2am"] .scene .k23{fill:#81555f}
+[data-hour="2am"] .scene .k27{fill:#6c4956}
+[data-hour="2am"] .scene .k2d{fill:#1d172d}
+[data-hour="2am"] .scene .k2e{fill:#2a1f35}
+[data-hour="2am"] .scene .k2l{fill:#3f3147}
+[data-hour="2am"] .scene .k2w{fill:#473f53}
+[data-hour="2am"] .scene .k30{fill:#463950}
+[data-hour="2am"] .scene .k31{fill:#4e485e}
+[data-hour="2am"] .scene .mn-dark{fill:#2e2a46}
 :root[data-hour="2am"]{--sky:var(--azalea)}
 /* 4am */
 [data-hour="4am"] .scene .k2{fill:#432d31}
@@ -165,19 +166,19 @@
 [data-hour="4am"] .scene .k15{fill:#624947}
 [data-hour="4am"] .scene .k17{fill:#403444}
 [data-hour="4am"] .scene .k18{fill:#5e454f}
-[data-hour="4am"] .scene .k1l{fill:#869674}
-[data-hour="4am"] .scene .k1q{fill:#966564}
-[data-hour="4am"] .scene .k1r{fill:#81534f}
-[data-hour="4am"] .scene .k1u{fill:#2c2639}
-[data-hour="4am"] .scene .k22{fill:#805658}
-[data-hour="4am"] .scene .k26{fill:#6b4950}
-[data-hour="4am"] .scene .k2c{fill:#1d182a}
-[data-hour="4am"] .scene .k2d{fill:#291f30}
-[data-hour="4am"] .scene .k2k{fill:#3d3241}
-[data-hour="4am"] .scene .k2v{fill:#453f4d}
-[data-hour="4am"] .scene .k2z{fill:#443a4a}
-[data-hour="4am"] .scene .k30{fill:#4d4957}
-[data-hour="4am"] .scene .mn-dark{fill:#594662}
+[data-hour="4am"] .scene .k1m{fill:#869674}
+[data-hour="4am"] .scene .k1r{fill:#966564}
+[data-hour="4am"] .scene .k1s{fill:#81534f}
+[data-hour="4am"] .scene .k1v{fill:#2c2639}
+[data-hour="4am"] .scene .k23{fill:#805658}
+[data-hour="4am"] .scene .k27{fill:#6b4950}
+[data-hour="4am"] .scene .k2d{fill:#1d182a}
+[data-hour="4am"] .scene .k2e{fill:#291f30}
+[data-hour="4am"] .scene .k2l{fill:#3d3241}
+[data-hour="4am"] .scene .k2w{fill:#453f4d}
+[data-hour="4am"] .scene .k30{fill:#443a4a}
+[data-hour="4am"] .scene .k31{fill:#4d4957}
+[data-hour="4am"] .scene .mn-dark{fill:#543e59}
 :root[data-hour="4am"]{--sky:var(--coral)}
 .scene .moon{transform:translate(calc(var(--moon-x,31) * 8px),calc(var(--moon-y,12) * 8px))}
 .scene .mn-halo{fill-opacity:.1}

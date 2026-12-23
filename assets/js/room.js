@@ -49,15 +49,18 @@ const CRATERS = new Set(["-1,-1", "1,1", "2,-2", "-2,2"]);
 /** The moon on phase f as pixels round its centre (0, 0): the lit face, its craters, a softer
     shade where the shadow begins (and down the lower right of a broad moon), the unlit disc,
     and a dithered halo whose reach follows how much of it is lit. One pixel is 8 x 8 units in
-    the room's SVG. Seen from the north, a waxing moon is lit on the right. */
+    the room's SVG. Seen from the north, a waxing moon is lit on the right. A thin crescent is
+    narrower than a pixel, so its rim is lit whole, a longer arc as it grows: never a few loose
+    squares, and never nothing while it is still called a crescent. */
 export function moonPixels(f, r = 4.4) {
   const out = { halo: [], dark: [], lit: [], edge: [], crater: [] };
   const k = Math.cos(2 * Math.PI * f), waxing = f <= 0.5, lit = moonLit(f);
   const R = r + 2.8, n = Math.ceil(R);
+  const crescent = moonName(f).endsWith("crescent"), arc = Math.min(4, 2 + Math.floor(lit / 0.05));
   const on = (x, y) => {
-    if (Math.hypot(x, y) >= r || lit < 0.02) return false;
-    const w = Math.sqrt(r * r - y * y);
-    return waxing ? x >= k * w : x <= -k * w;
+    if (Math.hypot(x, y) >= r || (lit < 0.02 && !crescent)) return false;
+    const w = Math.sqrt(r * r - y * y), side = waxing ? x : -x;   // toward the lit side
+    return side >= k * w || (crescent && Math.abs(y) <= arc && Math.hypot(side + 1, y) >= r);
   };
   for (let y = -n; y <= n; y++) {
     for (let x = -n; x <= n; x++) {
@@ -65,7 +68,8 @@ export function moonPixels(f, r = 4.4) {
       if (d < r) {
         if (!on(x, y)) out.dark.push([x, y]);
         else if (CRATERS.has(`${x},${y}`)) out.crater.push([x, y]);
-        else if (!on(waxing ? x - 1 : x + 1, y) && Math.hypot(waxing ? x - 1 : x + 1, y) < r) out.edge.push([x, y]);
+        // the soft edge, where there is a brighter pixel outside it
+        else if (on(waxing ? x + 1 : x - 1, y) && !on(waxing ? x - 1 : x + 1, y) && Math.hypot(waxing ? x - 1 : x + 1, y) < r) out.edge.push([x, y]);
         // a broad moon gets some volume: a softer band down its lower right
         else if (lit > 0.6 && x + y * 0.5 > 2.2) out.edge.push([x, y]);
         else out.lit.push([x, y]);
